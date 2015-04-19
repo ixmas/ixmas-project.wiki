@@ -1,1 +1,1 @@
-iXmas : the architecture evolves to optimize user satisfaction.
+ixmas : the architecture evolves to optimize user satisfaction.
