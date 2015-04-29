@@ -1,1 +1,1 @@
-ixmas : the architecture evolves to optimize user satisfaction.
+ixmas : improve architecture to maximize agent satisfaction
