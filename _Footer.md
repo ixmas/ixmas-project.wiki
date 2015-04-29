@@ -1,8 +1,8 @@
 ixmas : improve architecture to maximize agent satisfaction
 
 Modules:
-* [Ixmas-core](Ixmas-core)
 * [Algorithm](Algorithm)
+* [Core](Core)
 * [Database](Database)
 * [Datastructure](Datastructure)
 * [Distributed](Distributed)
